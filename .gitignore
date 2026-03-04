@@ -1,0 +1,28 @@
+# ======================
+# Backend (Spring Boot)
+# ======================
+backend/target/
+backend/.idea/
+*.log
+
+# ======================
+# Web (React + Vite)
+# ======================
+dashboard/node_modules/
+dashboard/dist/
+
+# ======================
+# Mobile (Android)
+# ======================
+mobile/.gradle/
+mobile/build/
+mobile/app/build/
+mobile/.idea/
+*.iml
+local.properties
+
+# ======================
+# OS Files
+# ======================
+.DS_Store
+Thumbs.db
